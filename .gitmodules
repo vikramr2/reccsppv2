@@ -1,0 +1,6 @@
+[submodule "reference/reccs-orig"]
+	path = reference/reccs-orig
+	url = https://github.com/vikramr2/reccs-orig.git
+[submodule "extlib/VieCut"]
+	path = extlib/VieCut
+	url = https://github.com/vikramr2/VieCut.git
